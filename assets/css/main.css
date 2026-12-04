@@ -30,6 +30,8 @@ footer, header, hgroup, menu, nav, section {
 	display: block;}
 
 h1{text-align: center;}
+h2{text-align: center;}
+
 body {
 	line-height: 1;
 }
